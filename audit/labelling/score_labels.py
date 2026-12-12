@@ -3,7 +3,8 @@ Combine the teammates' blind-labelling answers (erebus-labels-<name>.json, downl
 from Erebus-Blind-Labelling.html) with blind_key.json.
 
 Reports, for the review queue and for the hidden clutter controls separately: each
-labeller's ship / not / can't-tell shares, the majority view per image, and agreement
+labeller's ship / not / can't-tell shares, the most common answer per image, how many images
+more than half the labellers called a ship (the README figure), and agreement
 (mean pairwise % agreement and Fleiss' kappa over images every labeller answered).
 Writes audit/results/blind_labelling.json.
 
@@ -52,6 +53,8 @@ def summarise(items: list[dict], raters: dict[str, dict]) -> dict:
              max(1, sum(c in raters[a] and c in raters[b] for c in codes))
              for a, b in combinations(raters, 2)]
     return {"n_images": len(codes), "per_labeller": per_rater,
+            "ship_by_more_than_half": sum(counts[c]["ship"] * 2 > len(raters) for c in codes),
+            "ship_by_nobody": sum(counts[c]["ship"] == 0 for c in codes),
             "majority": {k: maj.get(k, 0) for k in (*CATS, "split")},
             "mean_pairwise_agreement": round(sum(pairs) / len(pairs), 3) if pairs else None,
             "fleiss_kappa": fleiss_kappa(full, len(raters)), "kappa_images": len(full)}
@@ -78,7 +81,7 @@ def main(folder: Path) -> None:
     OUT.write_text(json.dumps(result, indent=2), encoding="utf-8")
     for part in ("queue", "clutter_controls"):
         s = result[part]
-        print(f"{part}: {s['n_images']} images, majority {s['majority']}, "
+        print(f"{part}: {s['n_images']} images, ship by >half {s['ship_by_more_than_half']}, most common {s['majority']}, "
               f"agreement {s['mean_pairwise_agreement']}, Fleiss kappa {s['fleiss_kappa']}")
     print(f"-> {OUT}")
 

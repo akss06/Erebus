@@ -1,7 +1,13 @@
 {
   "labellers": [
     "Labeller B",
-    "Labeller C"
+    "Labeller C",
+    "Labeller D",
+    "Labeller E",
+    "Labeller F",
+    "Labeller G",
+    "Labeller H",
+    "Labeller I"
   ],
   "queue": {
     "n_images": 73,
@@ -17,16 +23,54 @@
         "ship": 0.534,
         "not": 0.247,
         "unsure": 0.219
+      },
+      "Labeller D": {
+        "answered": 73,
+        "ship": 0.795,
+        "not": 0.11,
+        "unsure": 0.096
+      },
+      "Labeller E": {
+        "answered": 73,
+        "ship": 0.534,
+        "not": 0.37,
+        "unsure": 0.096
+      },
+      "Labeller F": {
+        "answered": 73,
+        "ship": 0.521,
+        "not": 0.479,
+        "unsure": 0.0
+      },
+      "Labeller G": {
+        "answered": 73,
+        "ship": 0.151,
+        "not": 0.616,
+        "unsure": 0.233
+      },
+      "Labeller H": {
+        "answered": 73,
+        "ship": 0.589,
+        "not": 0.219,
+        "unsure": 0.192
+      },
+      "Labeller I": {
+        "answered": 73,
+        "ship": 0.315,
+        "not": 0.644,
+        "unsure": 0.041
       }
     },
+    "ship_by_more_than_half": 37,
+    "ship_by_nobody": 2,
     "majority": {
-      "ship": 29,
-      "not": 2,
-      "unsure": 2,
-      "split": 40
+      "ship": 47,
+      "not": 19,
+      "unsure": 1,
+      "split": 6
     },
-    "mean_pairwise_agreement": 0.452,
-    "fleiss_kappa": -0.016,
+    "mean_pairwise_agreement": 0.421,
+    "fleiss_kappa": 0.023,
     "kappa_images": 73
   },
   "clutter_controls": {
@@ -43,16 +87,54 @@
         "ship": 0.05,
         "not": 0.6,
         "unsure": 0.35
+      },
+      "Labeller D": {
+        "answered": 20,
+        "ship": 0.65,
+        "not": 0.15,
+        "unsure": 0.2
+      },
+      "Labeller E": {
+        "answered": 20,
+        "ship": 0.2,
+        "not": 0.55,
+        "unsure": 0.25
+      },
+      "Labeller F": {
+        "answered": 20,
+        "ship": 0.05,
+        "not": 0.95,
+        "unsure": 0.0
+      },
+      "Labeller G": {
+        "answered": 20,
+        "ship": 0.0,
+        "not": 0.85,
+        "unsure": 0.15
+      },
+      "Labeller H": {
+        "answered": 20,
+        "ship": 0.1,
+        "not": 0.55,
+        "unsure": 0.35
+      },
+      "Labeller I": {
+        "answered": 20,
+        "ship": 0.25,
+        "not": 0.65,
+        "unsure": 0.1
       }
     },
+    "ship_by_more_than_half": 1,
+    "ship_by_nobody": 4,
     "majority": {
       "ship": 1,
-      "not": 5,
-      "unsure": 3,
-      "split": 11
+      "not": 16,
+      "unsure": 1,
+      "split": 2
     },
-    "mean_pairwise_agreement": 0.45,
-    "fleiss_kappa": 0.091,
+    "mean_pairwise_agreement": 0.448,
+    "fleiss_kappa": 0.031,
     "kappa_images": 20
   },
   "queue_by_class": {
@@ -70,16 +152,54 @@
           "ship": 0.5,
           "not": 0.219,
           "unsure": 0.281
+        },
+        "Labeller D": {
+          "answered": 32,
+          "ship": 0.812,
+          "not": 0.188,
+          "unsure": 0.0
+        },
+        "Labeller E": {
+          "answered": 32,
+          "ship": 0.688,
+          "not": 0.281,
+          "unsure": 0.031
+        },
+        "Labeller F": {
+          "answered": 32,
+          "ship": 0.625,
+          "not": 0.375,
+          "unsure": 0.0
+        },
+        "Labeller G": {
+          "answered": 32,
+          "ship": 0.125,
+          "not": 0.719,
+          "unsure": 0.156
+        },
+        "Labeller H": {
+          "answered": 32,
+          "ship": 0.562,
+          "not": 0.25,
+          "unsure": 0.188
+        },
+        "Labeller I": {
+          "answered": 32,
+          "ship": 0.25,
+          "not": 0.688,
+          "unsure": 0.062
         }
       },
+      "ship_by_more_than_half": 18,
+      "ship_by_nobody": 0,
       "majority": {
-        "ship": 11,
-        "not": 0,
-        "unsure": 1,
-        "split": 20
+        "ship": 22,
+        "not": 6,
+        "unsure": 0,
+        "split": 4
       },
-      "mean_pairwise_agreement": 0.375,
-      "fleiss_kappa": -0.176,
+      "mean_pairwise_agreement": 0.395,
+      "fleiss_kappa": -0.047,
       "kappa_images": 32
     },
     "LOW_CONFIDENCE": {
@@ -96,16 +216,54 @@
           "ship": 0.0,
           "not": 0.333,
           "unsure": 0.667
+        },
+        "Labeller D": {
+          "answered": 3,
+          "ship": 0.0,
+          "not": 0.333,
+          "unsure": 0.667
+        },
+        "Labeller E": {
+          "answered": 3,
+          "ship": 0.0,
+          "not": 0.667,
+          "unsure": 0.333
+        },
+        "Labeller F": {
+          "answered": 3,
+          "ship": 0.667,
+          "not": 0.333,
+          "unsure": 0.0
+        },
+        "Labeller G": {
+          "answered": 3,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
+        },
+        "Labeller H": {
+          "answered": 3,
+          "ship": 0.0,
+          "not": 0.333,
+          "unsure": 0.667
+        },
+        "Labeller I": {
+          "answered": 3,
+          "ship": 0.333,
+          "not": 0.667,
+          "unsure": 0.0
         }
       },
+      "ship_by_more_than_half": 0,
+      "ship_by_nobody": 1,
       "majority": {
         "ship": 0,
-        "not": 0,
-        "unsure": 0,
-        "split": 3
+        "not": 2,
+        "unsure": 1,
+        "split": 0
       },
-      "mean_pairwise_agreement": 0.0,
-      "fleiss_kappa": -0.636,
+      "mean_pairwise_agreement": 0.369,
+      "fleiss_kappa": -0.032,
       "kappa_images": 3
     },
     "PERSISTENT_UNIDENTIFIED": {
@@ -122,15 +280,53 @@
           "ship": 0.0,
           "not": 1.0,
           "unsure": 0.0
+        },
+        "Labeller D": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 0.0,
+          "unsure": 1.0
+        },
+        "Labeller E": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
+        },
+        "Labeller F": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
+        },
+        "Labeller G": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
+        },
+        "Labeller H": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 0.0,
+          "unsure": 1.0
+        },
+        "Labeller I": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
         }
       },
+      "ship_by_more_than_half": 0,
+      "ship_by_nobody": 1,
       "majority": {
         "ship": 0,
         "not": 1,
         "unsure": 0,
         "split": 0
       },
-      "mean_pairwise_agreement": 1.0,
+      "mean_pairwise_agreement": 0.571,
       "fleiss_kappa": null,
       "kappa_images": 1
     },
@@ -148,16 +344,54 @@
           "ship": 0.176,
           "not": 0.529,
           "unsure": 0.294
+        },
+        "Labeller D": {
+          "answered": 17,
+          "ship": 0.882,
+          "not": 0.0,
+          "unsure": 0.118
+        },
+        "Labeller E": {
+          "answered": 17,
+          "ship": 0.353,
+          "not": 0.471,
+          "unsure": 0.176
+        },
+        "Labeller F": {
+          "answered": 17,
+          "ship": 0.176,
+          "not": 0.824,
+          "unsure": 0.0
+        },
+        "Labeller G": {
+          "answered": 17,
+          "ship": 0.294,
+          "not": 0.412,
+          "unsure": 0.294
+        },
+        "Labeller H": {
+          "answered": 17,
+          "ship": 0.294,
+          "not": 0.412,
+          "unsure": 0.294
+        },
+        "Labeller I": {
+          "answered": 17,
+          "ship": 0.176,
+          "not": 0.765,
+          "unsure": 0.059
         }
       },
+      "ship_by_more_than_half": 3,
+      "ship_by_nobody": 0,
       "majority": {
-        "ship": 3,
-        "not": 1,
-        "unsure": 1,
-        "split": 12
+        "ship": 7,
+        "not": 9,
+        "unsure": 0,
+        "split": 1
       },
-      "mean_pairwise_agreement": 0.294,
-      "fleiss_kappa": -0.094,
+      "mean_pairwise_agreement": 0.355,
+      "fleiss_kappa": -0.027,
       "kappa_images": 17
     },
     "UNVERIFIED_TARGET": {
@@ -174,15 +408,53 @@
           "ship": 1.0,
           "not": 0.0,
           "unsure": 0.0
+        },
+        "Labeller D": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
+        },
+        "Labeller E": {
+          "answered": 1,
+          "ship": 1.0,
+          "not": 0.0,
+          "unsure": 0.0
+        },
+        "Labeller F": {
+          "answered": 1,
+          "ship": 1.0,
+          "not": 0.0,
+          "unsure": 0.0
+        },
+        "Labeller G": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
+        },
+        "Labeller H": {
+          "answered": 1,
+          "ship": 1.0,
+          "not": 0.0,
+          "unsure": 0.0
+        },
+        "Labeller I": {
+          "answered": 1,
+          "ship": 0.0,
+          "not": 1.0,
+          "unsure": 0.0
         }
       },
+      "ship_by_more_than_half": 1,
+      "ship_by_nobody": 0,
       "majority": {
         "ship": 1,
         "not": 0,
         "unsure": 0,
         "split": 0
       },
-      "mean_pairwise_agreement": 1.0,
+      "mean_pairwise_agreement": 0.464,
       "fleiss_kappa": null,
       "kappa_images": 1
     },
@@ -200,16 +472,54 @@
           "ship": 1.0,
           "not": 0.0,
           "unsure": 0.0
+        },
+        "Labeller D": {
+          "answered": 19,
+          "ship": 0.895,
+          "not": 0.0,
+          "unsure": 0.105
+        },
+        "Labeller E": {
+          "answered": 19,
+          "ship": 0.526,
+          "not": 0.368,
+          "unsure": 0.105
+        },
+        "Labeller F": {
+          "answered": 19,
+          "ship": 0.632,
+          "not": 0.368,
+          "unsure": 0.0
+        },
+        "Labeller G": {
+          "answered": 19,
+          "ship": 0.105,
+          "not": 0.526,
+          "unsure": 0.368
+        },
+        "Labeller H": {
+          "answered": 19,
+          "ship": 1.0,
+          "not": 0.0,
+          "unsure": 0.0
+        },
+        "Labeller I": {
+          "answered": 19,
+          "ship": 0.579,
+          "not": 0.421,
+          "unsure": 0.0
         }
       },
+      "ship_by_more_than_half": 15,
+      "ship_by_nobody": 0,
       "majority": {
-        "ship": 14,
-        "not": 0,
+        "ship": 17,
+        "not": 1,
         "unsure": 0,
-        "split": 5
+        "split": 1
       },
-      "mean_pairwise_agreement": 0.737,
-      "fleiss_kappa": -0.124,
+      "mean_pairwise_agreement": 0.521,
+      "fleiss_kappa": -0.009,
       "kappa_images": 19
     }
   }

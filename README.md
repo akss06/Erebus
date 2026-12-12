@@ -251,30 +251,31 @@ single biggest gap in operational-grade matching.
 
 ### Blind labelling of the review queue (Oct 2026)
 
-Do the locations the app puts in front of an analyst actually look like ships? Three team
-members labelled 93 radar crops in an offline sheet that showed **only the image** (no class,
+Do the locations the app puts in front of an analyst actually look like ships? Nine
+people (three team members, six from outside the team) each labelled 93 radar crops in an
+offline sheet that showed **only the image** (no class,
 score, AIS status or date), in random order: the **73 Gulf review-queue locations** plus
 **20 detections the system had discarded as clutter**, mixed in as hidden controls. Each image
 was judged "looks like a ship", "not a ship" or "can't tell".
 
-| Group | ≥ 2 of 3 said "ship" | Nobody said "ship" |
+| Group | ≥ 5 of 9 said "ship" | Nobody said "ship" |
 |---|---|---|
-| Review queue (all) | **48 / 73** | 9 / 73 |
-| · no AIS match | 23 / 32 | 1 / 32 |
-| · AIS-broadcasting likely vessels | 19 / 19 | 0 / 19 |
-| · possibly fixed object / reef | 5 / 17 | 5 / 17 |
-| Discarded as clutter (controls) | **2 / 20** | 15 / 20 |
+| Review queue (all) | **45 / 73** | 2 / 73 |
+| · no AIS match | 21 / 32 | 0 / 32 |
+| · AIS-broadcasting likely vessels | 18 / 19 | 0 / 19 |
+| · possibly fixed object / reef | 5 / 17 | 0 / 17 |
+| Discarded as clutter (controls) | **1 / 20** | 4 / 20 |
 
 The queue is strongly concentrated on ship-like targets compared with what the filter throws
-away, and every AIS ship was recognised. **Limits:** agreement between labellers was low
-(55–78 % pairwise on ship vs not; Fleiss κ = 0.15), the labellers are team members rather than
-independent radar experts, Labeller A is the project author and finished quickly, and the
-control set is small. Without Labeller A, both remaining labellers said "ship" for 29/73 queue
-locations vs 1/20 controls. This is **not an accuracy figure**: "looks like a ship" is a human
+away, and 18 of the 19 AIS ships were recognised. **Limits:** agreement between labellers was
+very low (33–82 % pairwise on ship vs not; Fleiss κ = 0.09 over all 93 images, 0.05 within the
+queue), some labellers were far stricter than others, nobody was tested for radar expertise,
+Labeller A is the project author, and the control set is small. Without Labeller A, at least
+5 of the other 8 said "ship" for 37/73 queue locations vs 1/20 controls. This is **not an accuracy figure**: "looks like a ship" is a human
 judgement of a 1.2 km radar crop, not ground truth.
 
-Files: `audit/labelling/` (sheet builder, template, scorer, answer key) and
-`audit/results/blind_labelling.json` (`…_excl_labeller_a.json` without Labeller A).
+Files: `audit/labelling/` (sheet builder, template, scorer, answer key, anonymised
+answers) and `audit/results/blind_labelling.json` (`…_excl_labeller_a.json` without Labeller A).
 
 ### Cross-check with an Indian satellite: ISRO EOS-04, 29 Aug 2026
 
